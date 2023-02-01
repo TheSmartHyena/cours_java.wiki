@@ -4,7 +4,7 @@
 Les boucles en Java sont utilisées pour exécuter une série d'instructions plusieurs fois. Il existe deux types de boucles en Java : les boucles `for` et les boucles `while`.
 
 1. Boucle for:
-La boucle for est utilisée pour exécuter un nombre connu de fois. La syntaxe de la boucle for est la suivante :
+La boucle for est utilisée pour exécuter un nombre connu de fois. La syntaxe de la boucle for est la suivante:
 
 ```scss
 for (initialisation; condition; incrémentation) {
