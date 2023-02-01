@@ -43,7 +43,8 @@ Il est important de noter que la condition doit être mise à jour à l'intérie
 
 J'espère que ce cours vous aide à comprendre les boucles en Java!
 
-### Exercice 1 : Créer un tableau de 10 entiers et initialiser les éléments du tableau à des valeurs aléatoires comprises entre 0 et 100. Afficher le tableau.
+### Exercice 1: 
+Créer un tableau de 10 entiers et initialiser les éléments du tableau à des valeurs aléatoires comprises entre 0 et 100. Afficher le tableau.
 
 ```java
 import java.util.Random;
@@ -65,7 +66,8 @@ public class Main {
 }
 ```
 
-### Exercice 2 : Créer un tableau de mots et afficher le nombre de mots dans le tableau.
+### Exercice 2: 
+Créer un tableau de mots et afficher le nombre de mots dans le tableau.
 
 ```typescript
 public class Main {
@@ -77,7 +79,8 @@ public class Main {
 }
 ```
 
-### Exercice 3 : Créer un tableau de nombres et trouver le plus grand nombre.
+### Exercice 3: 
+Créer un tableau de nombres et trouver le plus grand nombre.
 
 ```csharp
 public class Main {
