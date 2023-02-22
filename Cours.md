@@ -281,12 +281,12 @@ La programmation orientée objet en Java permet de créer des programmes plus mo
 
 7. Les exceptions en Java sont des événements qui se produisent pendant l'exécution d'un programme et qui perturbent le déroulement normal des opérations. Les exceptions peuvent être gérées à l'aide de la gestion des exceptions, qui permet de détecter et de traiter les erreurs qui se produisent pendant l'exécution d'un programme.
 
-1. Types d'exceptions en Java :
+* Types d'exceptions en Java :
 
 - Les exceptions vérifiées : Ce sont des exceptions qui doivent être gérées explicitement. Elles sont vérifiées à la compilation, ce qui signifie que le code qui génère ces exceptions doit être entouré d'une clause try-catch ou être déclaré pour les lancer (throw).
 - Les exceptions non vérifiées : Ce sont des exceptions qui n'ont pas besoin d'être gérées explicitement. Elles sont levées à l'exécution et peuvent être interceptées avec une clause try-catch, mais cela n'est pas obligatoire. Les exceptions non vérifiées sont souvent causées par des erreurs dans le code, telles que les erreurs de syntaxe.
 
-2. Syntaxe de base de la gestion des exceptions :
+* Syntaxe de base de la gestion des exceptions :
 La gestion des exceptions se fait à l'aide de trois blocs : try, catch et finally.
 
 - Le bloc try contient le code qui peut potentiellement générer une exception.
@@ -307,7 +307,7 @@ try {
 
 Dans cet exemple, `ExceptionType` est le type d'exception que vous souhaitez intercepter.
 
-3. Utilisation des blocs try-catch :
+* Utilisation des blocs try-catch :
 Les blocs try-catch peuvent être utilisés pour gérer des exceptions de deux manières différentes :
 
 - Intercepter une exception : Dans ce cas, le bloc catch contient le code qui sera exécuté si une exception est levée.
@@ -340,5 +340,5 @@ try {
 
 Dans cet exemple, si le fichier est vide, le bloc catch lancera une nouvelle exception `IOException` avec le message "Le fichier est vide.".
 
-4. Utilisation du bloc finally :
+* Utilisation du bloc finally :
 Le bloc finally est exécuté qu'une exception soit levée ou non. Il est souvent utilisé pour effectuer des tâches de net
