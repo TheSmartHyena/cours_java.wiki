@@ -39,7 +39,7 @@ Exemple:
 Input:  
 .. / .-.. --- ...- . / -... .- -. .- -. .- ...  
 
-Output attendu: 
+Output attendu:  
 .. / .-.. --- ...- . / -... .- -. .- -. .- ... -> I love bananas. 
 
 3. calculatrice
