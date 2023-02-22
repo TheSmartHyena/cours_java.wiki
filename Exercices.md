@@ -18,9 +18,9 @@ https://fr.wikipedia.org/wiki/Camel_case
 
 Input: 
 * Un fichier texte, une ligne représentant une phrase à convertir
+
 Output: 
-* Un nouveau fichier texte, généré au même endroit que le fichier à traduire, incluant la phrase à convertir et sa traduction.
-Exemple:
+* Un nouveau fichier texte, généré au même endroit que le fichier à traduire, incluant la phrase à convertir et sa traduction. Exemple:
 
 Input: 
 I love bananas
