@@ -181,6 +181,24 @@ public class Etudiant extends Personne {
 }
 ```
 
+5. Collections: Les collections en Java sont des outils pour stocker et manipuler des groupes d'objets. Les collections courantes incluent les ArrayList, les HashMap et les Sets. Exemple:
+
+```typescript
+import java.util.ArrayList;
+
+public class Main {
+  public static void main(String[] args) {
+    ArrayList<String> colors = new ArrayList<String>();
+    colors.add("Red");
+    colors.add("Green");
+    colors.add("Blue");
+
+    for (String color : colors) {
+      System.out.println(color);
+    }
+  }
+}
+
 Dans cet exemple, la classe `Etudiant` hérite de la classe `Personne` et ajoute sa propre variable d'instance `programme` et méthode `afficherDetails()`.
 
 La programmation orientée objet en Java permet de créer des programmes plus modulaires et plus faciles à maintenir. En utilisant les concepts de classe, d'objet, d'encapsulation et d'héritage, vous pouvez créer des programmes qui sont plus efficaces et plus extensibles.
