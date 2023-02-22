@@ -22,11 +22,11 @@ Input:
 Output: 
 * Un nouveau fichier texte, généré au même endroit que le fichier à traduire, incluant la phrase à convertir et sa version convertie. Exemple:
 
-Input: 
-I love bananas. 
+Input:  
+I love bananas.  
 
-Output attendu: 
-I love bananas -> iLoveBananas. 
+Output attendu:  
+I love bananas -> iLoveBananas.  
 
 2. morse file decoder. 
 Input:  
