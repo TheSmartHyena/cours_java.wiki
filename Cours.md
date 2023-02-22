@@ -181,7 +181,82 @@ public class Etudiant extends Personne {
 }
 ```
 
-5. Collections: Les collections en Java sont des outils pour stocker et manipuler des groupes d'objets. Les collections courantes incluent les ArrayList, les HashMap et les Sets. Exemple:
+5. Le polymorphisme est un concept clé de la programmation orientée objet (POO) en Java qui permet à une classe de prendre plusieurs formes. Cela signifie qu'un objet peut être traité comme s'il était de différents types, ce qui permet une grande flexibilité dans la conception de programmes.
+
+En utilisant des interfaces et des classes abstraites, vous pouvez créer des modèles de conception de programmes qui utilisent le polymorphisme pour offrir une grande flexibilité.
+
+* Polymorphisme avec interfaces: Les interfaces Java sont des spécifications de méthodes. Elles définissent un ensemble de méthodes que les classes implémentant l'interface doivent fournir.
+
+Exemple d'interface:
+
+```csharp
+public interface Forme {
+  double calculerAire();
+  double calculerPerimetre();
+}
+```
+
+Dans cet exemple, l'interface `Forme` définit deux méthodes qui doivent être implémentées par toutes les classes qui implémentent l'interface. Les méthodes `calculerAire` et `calculerPerimetre` sont des spécifications de méthodes qui décrivent ce que les classes implémentant l'interface doivent faire, mais ne définissent pas comment elles doivent le faire.
+
+Exemple d'implémentation d'interface:
+
+```csharp
+public class Rectangle implements Forme {
+  private double longueur;
+  private double largeur;
+
+  public Rectangle(double longueur, double largeur) {
+    this.longueur = longueur;
+    this.largeur = largeur;
+  }
+
+  public double calculerAire() {
+    return longueur * largeur;
+  }
+
+  public double calculerPerimetre() {
+    return 2 * (longueur + largeur);
+  }
+}
+```
+
+Dans cet exemple, la classe `Rectangle` implémente l'interface `Forme` et fournit des implémentations pour les méthodes `calculerAire` et `calculerPerimetre`. Cela signifie qu'un objet de type `Rectangle` peut être traité comme s'il était de type `Forme`.
+
+* Polymorphisme avec classes abstraites: Les classes abstraites Java sont des classes qui ne peuvent pas être instanciées directement, mais peuvent être utilisées pour définir des modèles pour d'autres classes.
+
+Exemple de classe abstraite:
+
+```csharp
+public abstract class Animal {
+  protected String nom;
+
+  public Animal(String nom) {
+    this.nom = nom;
+  }
+
+  public abstract void parler();
+}
+```
+
+Dans cet exemple, la classe `Animal` est une classe abstraite qui définit un modèle pour les animaux. Elle a une méthode `parler` qui est déclarée mais pas implémentée. Les classes dérivées de `Animal` devront fournir une implémentation pour cette méthode.
+
+Exemple d'implémentation de classe abstraite:
+
+```java
+public class Chien extends Animal {
+  public Chien(String nom) {
+    super(nom);
+  }
+
+  public void parler() {
+    System.out.println("Le chien " + nom + " aboie.");
+  }
+}
+```
+
+Dans cet exemple, la classe `Chien` étend la classe abstraite `Animal` et fournit une implémentation pour la méthode `parler`. Cela signifie qu'un objet de type `Chien` peut être traité comme s'il était de type `Animal`.
+
+6. Collections: Les collections en Java sont des outils pour stocker et manipuler des groupes d'objets. Les collections courantes incluent les ArrayList, les HashMap et les Sets. Exemple:
 
 ```typescript
 import java.util.ArrayList;
