@@ -28,9 +28,10 @@ I love bananas.
 Output attendu:  
 I love bananas -> iLoveBananas.  
 
-2. morse file decoder. 
+2. morse file decoder.  
 Input:  
 * Un fichier texte, une ligne représentant une phrase en morse à traduire en anglais.  
+
 Output:  
 * Un nouveau fichier texte, généré au même endroit que le fichier à traduire, incluant la phrase à traduire et sa traduction.  
 Exemple:  
