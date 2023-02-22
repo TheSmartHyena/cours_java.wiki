@@ -13,6 +13,16 @@
 
 # Exos:
 1. camelCaseInator
+Input: 
+* Un fichier texte, une ligne représentant une phrase en morse à traduire en anglais.
+Output: 
+* Un nouveau fichier texte, généré au même endroit que le fichier à traduire, incluant la phrase à traduire et sa traduction.
+Exemple: 
+Input: 
+.. / .-.. --- ...- . / -... .- -. .- -. .- ...
+Output attendu: 
+.. / .-.. --- ...- . / -... .- -. .- -. .- ... -> I love bananas
+
 2. morse file decoder
 3. calculatrice
 4. Hard Sudoku Solver
