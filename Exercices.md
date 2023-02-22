@@ -13,9 +13,9 @@
 
 # Exos:
 1. camelCaseInator
-2. 
-3. 
-4. 
-5. (bonus)
+2. morse file decoder
+3. calculatrice
+4. Hard Sudoku Solver
+5. (bonus) BECOME IMMORTAL
 
 
