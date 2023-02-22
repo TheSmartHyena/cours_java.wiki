@@ -98,3 +98,89 @@ public class Main {
    }
 }
 ```
+
+## La POO
+La programmation orientée objet (POO) est un paradigme de programmation qui utilise des objets pour représenter des entités du monde réel. En Java, tout est un objet, ce qui signifie que chaque programme Java est un programme orienté objet.
+
+Les quatre concepts fondamentaux de la POO en Java sont les suivants:
+
+1. Classe: Une classe est un modèle pour un objet qui définit les variables d'instance (attributs) et les méthodes qui peuvent être utilisées pour manipuler les variables d'instance.
+
+Exemple de classe:
+
+```csharp
+public class Personne {
+  String nom;
+  int age;
+
+  public Personne(String nom, int age) {
+    this.nom = nom;
+    this.age = age;
+  }
+
+  public void afficherDetails() {
+    System.out.println("Nom: " + nom);
+    System.out.println("Âge: " + age);
+  }
+}
+```
+
+2. Objet: Un objet est une instance d'une classe. Pour créer un objet, vous devez utiliser le mot-clé `new`.
+
+Exemple de création d'objet:
+
+```java
+Personne personne1 = new Personne("Jean", 25);
+```
+
+3. Encapsulation: L'encapsulation est le processus de regroupement des variables d'instance et des méthodes qui manipulent ces variables dans une classe. Les variables d'instance ne peuvent être accédées directement que par les méthodes de la classe.
+
+Exemple d'encapsulation:
+
+```csharp
+public class CompteBancaire {
+  private double solde;
+
+  public CompteBancaire(double solde) {
+    this.solde = solde;
+  }
+
+  public void deposer(double montant) {
+    solde += montant;
+  }
+
+  public void retirer(double montant) {
+    solde -= montant;
+  }
+
+  public double getSolde() {
+    return solde;
+  }
+}
+```
+
+Dans cet exemple, la variable d'instance `solde` est déclarée privée, ce qui signifie qu'elle ne peut être accédée directement que par les méthodes de la classe.
+
+4. Héritage: L'héritage est le processus de création d'une nouvelle classe à partir d'une classe existante. La nouvelle classe hérite des variables d'instance et des méthodes de la classe existante et peut ajouter ses propres variables d'instance et méthodes.
+
+Exemple d'héritage:
+
+```typescript
+public class Etudiant extends Personne {
+  String programme;
+
+  public Etudiant(String nom, int age, String programme) {
+    super(nom, age);
+    this.programme = programme;
+  }
+
+  public void afficherDetails() {
+    super.afficherDetails();
+    System.out.println("Programme: " + programme);
+  }
+}
+```
+
+Dans cet exemple, la classe `Etudiant` hérite de la classe `Personne` et ajoute sa propre variable d'instance `programme` et méthode `afficherDetails()`.
+
+La programmation orientée objet en Java permet de créer des programmes plus modulaires et plus faciles à maintenir. En utilisant les concepts de classe, d'objet, d'encapsulation et d'héritage, vous pouvez créer des programmes qui sont plus efficaces et plus extensibles.
