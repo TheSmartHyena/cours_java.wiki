@@ -278,6 +278,7 @@ Dans cet exemple, la classe `Etudiant` hérite de la classe `Personne` et ajoute
 
 La programmation orientée objet en Java permet de créer des programmes plus modulaires et plus faciles à maintenir. En utilisant les concepts de classe, d'objet, d'encapsulation et d'héritage, vous pouvez créer des programmes qui sont plus efficaces et plus extensibles.
 
+
 7. Les exceptions en Java sont des événements qui se produisent pendant l'exécution d'un programme et qui perturbent le déroulement normal des opérations. Les exceptions peuvent être gérées à l'aide de la gestion des exceptions, qui permet de détecter et de traiter les erreurs qui se produisent pendant l'exécution d'un programme.
 
 1. Types d'exceptions en Java :
