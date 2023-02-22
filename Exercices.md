@@ -12,7 +12,7 @@
 * Le code fonctionne comme demandé: 6 points
 
 # Exos:
-1. 
+1. camelCaseInator
 2. 
 3. 
 4. 
