@@ -13,6 +13,22 @@
 
 # Exos:
 1. camelCaseInator
+* Un fichier texte, une ligne représentant une phrase en morse à convertir au format camelCase dromadaire.
+https://fr.wikipedia.org/wiki/Camel_case
+
+Input: 
+* Un fichier texte, une ligne représentant une phrase à convertir
+Output: 
+* Un nouveau fichier texte, généré au même endroit que le fichier à traduire, incluant la phrase à convertir et sa traduction.
+Exemple:
+
+Input: 
+I love bananas
+
+Output attendu: 
+I love bananas -> iLoveBananas
+
+2. morse file decoder
 Input: 
 * Un fichier texte, une ligne représentant une phrase en morse à traduire en anglais.
 Output: 
@@ -25,7 +41,6 @@ Input:
 Output attendu: 
 .. / .-.. --- ...- . / -... .- -. .- -. .- ... -> I love bananas
 
-2. morse file decoder
 3. calculatrice
 4. Hard Sudoku Solver
 5. (bonus) BECOME IMMORTAL
