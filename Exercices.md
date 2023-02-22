@@ -20,26 +20,26 @@ Input:
 * Un fichier texte, une ligne représentant une phrase à convertir
 
 Output: 
-* Un nouveau fichier texte, généré au même endroit que le fichier à traduire, incluant la phrase à convertir et sa traduction. Exemple:
+* Un nouveau fichier texte, généré au même endroit que le fichier à traduire, incluant la phrase à convertir et sa version convertie. Exemple:
 
 Input: 
-I love bananas
+I love bananas. 
 
 Output attendu: 
-I love bananas -> iLoveBananas
+I love bananas -> iLoveBananas. 
 
-2. morse file decoder
-Input: 
-* Un fichier texte, une ligne représentant une phrase en morse à traduire en anglais.
-Output: 
-* Un nouveau fichier texte, généré au même endroit que le fichier à traduire, incluant la phrase à traduire et sa traduction.
-Exemple:
+2. morse file decoder. 
+Input:  
+* Un fichier texte, une ligne représentant une phrase en morse à traduire en anglais.  
+Output:  
+* Un nouveau fichier texte, généré au même endroit que le fichier à traduire, incluant la phrase à traduire et sa traduction.  
+Exemple:  
 
-Input: 
-.. / .-.. --- ...- . / -... .- -. .- -. .- ...
+Input:  
+.. / .-.. --- ...- . / -... .- -. .- -. .- ...  
 
 Output attendu: 
-.. / .-.. --- ...- . / -... .- -. .- -. .- ... -> I love bananas
+.. / .-.. --- ...- . / -... .- -. .- -. .- ... -> I love bananas. 
 
 3. calculatrice
 4. Hard Sudoku Solver
