@@ -44,7 +44,24 @@ Output attendu:
 .. / .-.. --- ...- . / -... .- -. .- -. .- ... -> I love bananas. 
 
 3. calculatrice
-4. Hard Sudoku Solver
+
+Input:  
+* Un fichier texte, une ligne représentant un calcul à effectuer
+
+Output:  
+* Un nouveau fichier texte, généré au même endroit que le fichier à calculer, incluant le calcul et le résultat. 
+Exemple:  
+
+Input:  
+5 * -0.33
+
+Output attendu:  
+5 * -0.33 =  -1.65
+
+Doit: 
+* Gérer la priorité, les nombres négatifs, les nombres à virgule et les 4 opération de bases, le tout en POO.
+
+4. Data parser
 5. (bonus) BECOME IMMORTAL
 
 
