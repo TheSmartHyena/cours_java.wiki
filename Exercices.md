@@ -54,9 +54,11 @@ Exemple:
 
 Input:  
 5 * -0.33
+10 + 3 * 10
 
 Output attendu:  
 5 * -0.33 =  -1.65
+10 + 3 * 10 = 40
 
 Doit: 
 * Gérer la priorité, les nombres négatifs, les nombres à virgule et les 4 opération de bases, le tout en POO.
