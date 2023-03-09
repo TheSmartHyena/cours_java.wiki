@@ -43,7 +43,7 @@ Le bebe sourit tendrement a sa mere
 2. morse file decoder.  
 
 Input:  
-* Un fichier texte, une ligne représentant une phrase en morse à traduire en anglais.  
+* Un fichier texte, une ligne représentant une phrase en morse à traduire en français.  
 
 Output:  
 * Un nouveau fichier texte, généré au même endroit que le fichier à traduire, incluant la phrase à traduire et sa traduction.  
@@ -54,6 +54,18 @@ Input:
 
 Output attendu:  
 .. / .-.. --- ...- . / -... .- -. .- -. .- ... -> I love bananas. 
+
+Dans le fichier text: 
+... --- ...
+-... --- -. .--- --- ..- .--- ---
+-.-. --- -- .--. --- -. - / -.-. .- / ...- .-
+-- . .-. -.-. ..
+.- ..- / .-. . ...- --- ..- .-.
+--- ..- ..
+-. --- -.
+.- / -... .. . -. - --- / ...- --- -..- .--
+.--- --- -.-- . ..-.. -..- / -. --- / -.-. --- -- .
+...- .. ... . / .-.. .- / ..-. .-. .- -. -.-. .
 
 3. calculatrice
 
