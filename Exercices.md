@@ -28,6 +28,18 @@ I love bananas.
 Output attendu:  
 I love bananas -> iLoveBananas.  
 
+Dans le fichier texte: 
+La voiture rouge se gare maladroitement
+Les enfants jouent joyeusement dans lherbe
+Le chat noir dort paisiblement sur letagere
+Le professeur explique patiemment le cours
+Les fleurs multicolores embellissent le jardin
+Les oiseaux chantent gaiement dans le ciel
+Les eleves ecrivent silencieusement leurs devoirs
+Les vagues sécrasent bruyamment sur la plage
+Les etoiles scintillent magnifiquement dans le ciel
+Le bebe sourit tendrement a sa mere
+
 2. morse file decoder.  
 
 Input:  
