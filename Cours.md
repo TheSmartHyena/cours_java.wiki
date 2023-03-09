@@ -158,7 +158,7 @@ public class Main {
 }
 ```
 
-Exercice 3: 
+### Exercice 4: 
 Implémenter une version simple et non orienté objet du tri rapide: [Lien](https://fr.wikipedia.org/wiki/Tri_rapide)
 
 ## La POO
