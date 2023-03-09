@@ -1,4 +1,63 @@
 # Notions de base
+## Les bases
+Variables
+Les variables sont des conteneurs qui stockent des données en mémoire. En Java, une variable doit être déclarée avec un type de données spécifique avant d'être utilisée. Les types de données de base comprennent int (entier), double (décimal), boolean (booléen) et char (caractère).
+
+Exemple:
+
+```java
+int x = 5;
+double y = 3.14;
+boolean isTrue = true;
+char c = 'a';
+```
+
+Opérateurs
+Les opérateurs sont des symboles qui effectuent des opérations sur des variables ou des valeurs. Les opérateurs arithmétiques de base comprennent + (addition), - (soustraction), * (multiplication) et / (division). Les opérateurs de comparaison comprennent == (égal), != (différent), < (inférieur à) et > (supérieur à).
+
+Exemple:
+
+```java
+int x = 5;
+int y = 3;
+int z = x + y; // z vaut 8
+boolean isTrue = x == y; // isTrue vaut false
+```
+
+Structures de contrôle
+Les structures de contrôle sont des blocs de code qui permettent de contrôler l'exécution d'un programme. Les structures de contrôle de base comprennent les instructions conditionnelles if/else et les boucles while et for.
+
+Exemple:
+
+```go
+int x = 5;
+if (x > 3) {
+    System.out.println("x est supérieur à 3");
+} else {
+    System.out.println("x est inférieur ou égal à 3");
+}
+
+for (int i = 0; i < 10; i++) {
+    System.out.println(i);
+}
+```
+
+Fonctions
+Les fonctions sont des blocs de code qui peuvent être appelés à partir d'autres parties d'un programme. En Java, une fonction doit être définie avec un type de retour spécifique et peut prendre des paramètres.
+
+Exemple:
+
+```csharp
+public int add(int x, int y) {
+    return x + y;
+}
+
+int result = add(2, 3); // result vaut 5
+```
+
+Conclusion
+Dans ce cours d'introduction, nous avons abordé les concepts de base de la programmation en Java, notamment les variables, les opérateurs, les structures de contrôle et les fonctions. Ces concepts sont la base de la programmation en Java et sont utilisés dans des programmes plus complexes.
+
 ## Les boucles
 
 Les boucles en Java sont utilisées pour exécuter une série d'instructions plusieurs fois. Il existe deux types de boucles en Java : les boucles `for` et les boucles `while`.
