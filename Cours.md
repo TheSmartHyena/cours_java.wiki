@@ -9,7 +9,7 @@ Exemple:
 int x = 5;
 double y = 3.14;
 boolean isTrue = true;
-char c = 'a';
+String test = 'aqzdqzg';
 ```
 
 Opérateurs
