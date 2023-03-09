@@ -4,12 +4,12 @@
 > nom_prenom/java_exercice_x
 
 # Barème: 
-* Le repo est correctement nommé et accessible: 2 points
+* (Bonus) Le repo est correctement nommé et accessible: +2 points
 * Le code s'exécute et s'importe sans problèmes: 2 points
 * Le rendu est fait en avance, avec communication: 2 points
 * Autonomie de la résolution: 2 points
 * Qualité du code (nommage, propreté, commentaires, pas de doublon etc ...): 6 points
-* Le code fonctionne comme demandé: 6 points
+* Le code fonctionne comme demandé: 8 points
 
 # Exos:
 1. camelCaseInator
