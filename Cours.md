@@ -126,14 +126,15 @@ public class Main {
 ```
 
 ### Exercice 2: 
-Créer un tableau de mots et afficher le nombre de mots dans le tableau.
+Créer un tableau de mots et afficher le nombre de caractère total de caractère présent dans le tableau.
 
 ```typescript
 public class Main {
    public static void main(String[] args) {
+      int total = 0;
       String[] words = {"Bonjour", "Comment", "Ça", "va"};
       
-      System.out.println("Nombre de mots : " + words.length);
+      System.out.println("Nombre de char : " + total);
    }
 }
 ```
