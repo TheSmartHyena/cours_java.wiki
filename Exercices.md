@@ -36,7 +36,7 @@ Le professeur explique patiemment le cours
 Les fleurs multicolores embellissent le jardin  
 Les oiseaux chantent gaiement dans le ciel  
 Les eleves ecrivent silencieusement leurs devoirs  
-Les vagues sécrasent bruyamment sur la plage  
+Les vagues secrasent bruyamment sur la plage  
 Les etoiles scintillent magnifiquement dans le ciel  
 Le bebe sourit tendrement a sa mere  
 
