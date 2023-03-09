@@ -164,6 +164,11 @@ Implémenter une version simple et non orienté objet du tri rapide: [Lien](http
 Entrée: Tableau d'entier avec 1 million d'éléments aléatoire inséré dedans, entier entre 0 et 100000. 
 Sortie: Afficher le premier et le dernier élement
 
+### Exercice récursivité
+Ecrire un sous-programme récursif qui calcule la somme des n premiers carrés. Par exemple, si
+n vaut 3, ce sous-programme calculera 1
+2 + 22 + 32
+
 ## La POO
 La programmation orientée objet (POO) est un paradigme de programmation qui utilise des objets pour représenter des entités du monde réel. En Java, tout est un objet, ce qui signifie que chaque programme Java est un programme orienté objet.
 
