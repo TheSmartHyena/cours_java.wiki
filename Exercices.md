@@ -87,7 +87,8 @@ Output attendu:
 Doit: 
 * Gérer la priorité, les nombres négatifs, les nombres à virgule et les 4 opération de bases, le tout en POO.
 
-4. Orienté objet
+4. Orienté objet. 
+
 Créez une classe nommée "Livre" qui contient les attributs suivants:  
 titre (string). 
 auteur (string). 
