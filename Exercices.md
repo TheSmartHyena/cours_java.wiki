@@ -67,27 +67,7 @@ Dans le fichier text:
 .--- --- -.-- . ..-.. -..- / -. --- / -.-. --- -- .  
 ...- .. ... . / .-.. .- / ..-. .-. .- -. -.-. .  
 
-3. calculatrice
-
-Input:  
-* Un fichier texte, une ligne représentant un calcul à effectuer
-
-Output:  
-* Un nouveau fichier texte, généré au même endroit que le fichier à calculer, incluant le calcul et le résultat. 
-Exemple:  
-
-Input:  
-5 * -0.33  
-10 + 3 * 10
-
-Output attendu:  
-5 * -0.33 =  -1.65  
-10 + 3 * 10 = 40
-
-Doit: 
-* Gérer la priorité, les nombres négatifs, les nombres à virgule et les 4 opération de bases, le tout en POO.
-
-4. Orienté objet. 
+3. Orienté objet. 
 
 Créez une classe nommée "Livre" qui contient les attributs suivants:  
 titre (string). 
@@ -123,6 +103,27 @@ Implémentez des méthodes dans chaque classe pour effectuer les opérations sui
 * Retourner un livre emprunté à la bibliothèque en utilisant le numéro d'identification du livre.  
 * Testez votre programme en créant plusieurs livres, auteurs et emprunteurs, en les ajoutant à la bibliothèque, en empruntant et en retournant des livres, et en affichant les informations de chaque objet.  
 
-5. (bonus) BECOME IMMORTAL
+3. calculatrice
+
+Input:  
+* Un fichier texte, une ligne représentant un calcul à effectuer
+
+Output:  
+* Un nouveau fichier texte, généré au même endroit que le fichier à calculer, incluant le calcul et le résultat. 
+Exemple:  
+
+Input:  
+5 * -0.33  
+10 + 3 * 10
+
+Output attendu:  
+5 * -0.33 =  -1.65  
+10 + 3 * 10 = 40
+
+Doit: 
+* Gérer la priorité, les nombres négatifs, les nombres à virgule et les 4 opération de bases, le tout en POO.
+
+
+5. (bonus) BECOME IMMORTAL - (to be written)
 
 
