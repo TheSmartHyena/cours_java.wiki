@@ -87,7 +87,41 @@ Output attendu:
 Doit: 
 * Gérer la priorité, les nombres négatifs, les nombres à virgule et les 4 opération de bases, le tout en POO.
 
-4. Data parser
+4. Orienté objet
+Créez une classe nommée "Livre" qui contient les attributs suivants:  
+titre (string). 
+auteur (string). 
+date de publication (string). 
+numéro d'identification (int). 
+disponibilité (bool). 
+
+Créez une classe nommée "Auteur" qui contient les attributs suivants 
+nom (string). 
+date de naissance (string). 
+nationalité (string). 
+
+Créez une classe nommée "Emprunteur" qui contient les attributs suivants:  
+nom (string). 
+adresse (string). 
+numéro de téléphone (string). 
+date d'emprunt (string). 
+date de retour (string).
+ 
+Implémentez des méthodes dans chaque classe pour effectuer les opérations suivantes:  
+* Ajouter un nouveau livre, auteur ou emprunteur.  
+* Supprimer un livre, auteur ou emprunteur existant.  
+* Modifier les attributs d'un livre, auteur ou emprunteur existant.  
+* Afficher la liste des livres, auteurs ou emprunteurs existants.  
+* Créez une classe "Bibliothèque" qui contient une liste de livres, une liste d'auteurs et une liste d'emprunteurs. Implémentez des méthodes * * pour effectuer les opérations suivantes:  
+
+* Ajouter un nouveau livre, auteur ou emprunteur à la bibliothèque.  
+* Supprimer un livre, auteur ou emprunteur existant de la bibliothèque.  
+* Modifier les attributs d'un livre, auteur ou emprunteur existant dans la bibliothèque.  
+* Afficher la liste des livres, auteurs ou emprunteurs existants dans la bibliothèque.  
+* Emprunter un livre de la bibliothèque en utilisant le numéro d'identification du livre et le nom de l'emprunteur.  
+* Retourner un livre emprunté à la bibliothèque en utilisant le numéro d'identification du livre.  
+* Testez votre programme en créant plusieurs livres, auteurs et emprunteurs, en les ajoutant à la bibliothèque, en empruntant et en retournant des livres, et en affichant les informations de chaque objet.  
+
 5. (bonus) BECOME IMMORTAL
 
 
