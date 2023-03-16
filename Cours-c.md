@@ -1,5 +1,8 @@
 # Les vecteurs
 
+## Documentation
+[Lien](https://cplusplus.com/reference/vector/vector/)
+
 Les vecteurs sont des structures de données dynamiques en C++. Ils permettent de stocker un ensemble de données de taille variable et de les manipuler facilement à l'aide de fonctions prédéfinies. Dans ce cours, nous allons explorer les bases des vecteurs en C++.
 
 ## Déclaration d'un vecteur
