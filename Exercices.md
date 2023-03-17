@@ -85,8 +85,12 @@ Créez une classe nommée "Emprunteur" qui contient les attributs suivants:
 nom (string). 
 adresse (string). 
 numéro de téléphone (string). 
-date d'emprunt (string). 
-date de retour (string).
+
+Un emprunt: 
+- Un Emprunteur
+- Un livre
+- Date d'emprunt
+- Date de retour
  
 Implémentez des méthodes dans chaque classe pour effectuer les opérations suivantes:  
 * Ajouter un nouveau livre, auteur ou emprunteur.  
