@@ -13,7 +13,7 @@
 
 # Exos:
 1. camelCaseInator
-* Un fichier texte, une ligne représentant une phrase en morse à convertir au format camelCase dromadaire.
+* Un fichier texte, une ligne représentant une phrase normale à convertir au format camelCase dromadaire.
 https://fr.wikipedia.org/wiki/Camel_case
 
 Input: 
@@ -56,16 +56,18 @@ Output attendu:
 .. / .-.. --- ...- . / -... .- -. .- -. .- ... -> I love bananas. 
 
 Dans le fichier text: 
-... --- ...  
--... --- -. .--- --- ..- .--- ---  
--.-. --- -- .--. --- -. - / -.-. .- / ...- .-  
--- . .-. -.-. ..  
-.- ..- / .-. . ...- --- ..- .-.  
---- ..- ..  
--. --- -.  
-.- / -... .. . -. - --- / ...- --- -..- .--  
-.--- --- -.-- . ..-.. -..- / -. --- / -.-. --- -- .  
-...- .. ... . / .-.. .- / ..-. .-. .- -. -.-. .  
+```
+··· −−− ··· 
+−··· −−− −· ·−−− −−− ··− ·−· 
+−·−· −−− −− −− · −· −  −·−·· ·−  ···− ·− 
+−− · ·−· −·−· ·· 
+·− ··−  ·−· · ···− −−− ·· ·−· 
+−−− ··− ·· 
+−· −−− −· 
+·−−·−  −··· ·· · −· − −−− − 
+·−−− −−− −·−− · ··− −··−  −· −−− · ·−·· 
+···− ·· ···− ·  ·−·· ·−  ··−· ·−· ·− −· −·−· · 
+```
 
 3. Orienté objet. 
 
