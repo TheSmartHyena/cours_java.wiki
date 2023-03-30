@@ -50,10 +50,14 @@ Output:
 Exemple:  
 
 Input:  
+```
 ..  .-.. --- ...- .  -... .- -. .- -. .- ...  
+```
 
 Output attendu:  
+```
 ..  .-.. --- ...- .  -... .- -. .- -. .- ...   -> I love bananas. 
+```
 
 Dans le fichier text: 
 ```
