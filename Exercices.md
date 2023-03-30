@@ -77,7 +77,7 @@ Dans le fichier text:
 
 Créez une classe nommée "Livre" qui contient les attributs suivants:  
 titre (string). 
-auteur (string). 
+auteur (Auteur). 
 date de publication (string). 
 numéro d'identification (int). 
 disponibilité (bool). 
